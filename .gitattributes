@@ -1,0 +1,5 @@
+* text=auto
+*.h text eol=crlf
+*.cpp text eol=crlf
+*.md text eol=lf
+*.wav binary
